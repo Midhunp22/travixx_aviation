@@ -1,5 +1,5 @@
 
-import 'package:flutter/widgets.dart';
+
 import 'package:material_ui/material_ui.dart';
 import 'package:travixx_aviation/core/theme/app_theme.dart';
 import 'package:travixx_aviation/screens/home/home_screen.dart';
